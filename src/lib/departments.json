@@ -1,0 +1,119 @@
+{
+	"church": {
+		"name": "RCCG Wisdom Seed Parish",
+		"form_title": "Worker Placement 2026",
+		"intro": "Help us place you where you'll thrive. Pick up to three departments in order of preference. You'll see each department's duties before locking in your next pick.",
+		"thank_you": "Thank you, your preferences have been recorded. The pastorate will be in touch."
+	},
+	"departments": [
+		{
+			"id": "evangelism",
+			"name": "Evangelism",
+			"tagline": "Reach the community with the gospel",
+			"rules": "• Regular personal and mass evangelism.\n• Enable the church to focus on the Great Commission.\n• Help the church grow larger by leading in the area of evangelism.\n• Lead and organise outreach programs."
+		},
+		{
+			"id": "follow_up",
+			"name": "Follow Up",
+			"tagline": "Welcome and care for first-timers",
+			"rules": "• Visit first-time visitors at home the first Sunday they come to church to build relationship and learn their challenges and needs (this is important and compulsory).\n• Design and oversee the collection of church visitor contact information.\n• Engage first-time visitors and build personal relationships — create a culture of connection.\n• Take note of absentee members on Sunday services and give them a call or visit."
+		},
+		{
+			"id": "prayer",
+			"name": "Prayer",
+			"tagline": "Stand in the gap for the parish",
+			"rules": "• Pray for the church: members, programs, progress, and God's power and presence.\n• Receive and pray for concerns and requests from individuals in the congregation.\n• Cover the various ministries / departments of the church with prayer and receive any prayer concerns they may have.\n• Facilitate prayer meetings.\n• Continue seeking the Lord's direction for the church.\n• Provide opportunities for the congregation to enrich their prayer lives.\n• Help plan and organise special prayer events (prayer conferences, workshops, National Day of Prayer, etc.).\n• Provide a prayer shield for the pastorate."
+		},
+		{
+			"id": "choir",
+			"name": "Choir",
+			"tagline": "Lead the congregation in worship",
+			"rules": "Leading and participating in divine worship as a choir member is a sacred responsibility, not to be taken lightly.\n\n• Primary role is to lead the congregation in praise and worship into God's presence.\n• Lead special ministrations before the word.\n• Take time to be spiritually focused before beginning a worship.\n• Be on time and ready to sing when the service begins.\n• Learn about the structure and meaning of the various services.\n• Understand the meaning of the hymns and their significance in the service.\n• Search for spiritual meaning in every song you sing — singing is not simply a performance but an act of worship: \"singing is believing.\"\n• Be open-minded to learning new music; do not complain.\n• Attend rehearsals. A choir is not a group of individuals wearing the same robe; it is a unit, a team, each supporting the other. This teamwork is learned through participating in rehearsals.\n• Be sensitive to tempo, balance, dynamics, articulation, and phrasing when singing."
+		},
+		{
+			"id": "drama",
+			"name": "Drama / Choreography",
+			"tagline": "Communicate the gospel through performance",
+			"rules": "• Use drama and choreography to communicate the gospel and enrich worship.\n\n[Detailed duties for this department will be communicated by the pastorate. Update this entry in src/lib/departments.json once finalised.]"
+		},
+		{
+			"id": "welfare",
+			"name": "Welfare, Hospitality & CSR",
+			"tagline": "Care, hospitality, and church social responsibility",
+			"rules": "• Coordinate the activities that involve hospitality and care ministries.\n• Be alert to the needs of the church membership and ways to serve those needs.\n• Provide hospitality arrangements for visiting pastors and special invited guests.\n• Prepare refreshments for church events or meetings.\n• Arrange for meals, foodstuff and gift items for church families when needed (birth of a baby, baby shower, death of a loved one, health crisis).\n• Be sensitive to the needs of people around us.\n• Provide necessary help to our immediate community when the need arises."
+		},
+		{
+			"id": "sanctuary",
+			"name": "Sanctuary Keeper, Sanitation & Beautification",
+			"tagline": "Keep the house clean and beautiful",
+			"rules": "• Cleaning the sanctuary and its environment.\n• Providing a safe and clean church decoration, flowers and designs."
+		},
+		{
+			"id": "sunday_school",
+			"name": "Sunday School",
+			"tagline": "Teach the Bible to the congregation",
+			"rules": "• Make every effort to effectively teach from the Bible lessons under the leadership of the Holy Spirit.\n• The teacher's goal is to use a variety of teaching methods to lead class members to discover the truths contained in the Bible passage and to apply those truths to their everyday lives.\n• Strive for very practical application of Bible truths.\n• Get to know the members within the class.\n• Challenge and encourage each class member in studying and meditating on God's word for personal development."
+		},
+		{
+			"id": "house_fellowship",
+			"name": "House Fellowship / Firm Foundation",
+			"tagline": "Disciple new converts, believers, and workers-in-training",
+			"rules": "• Run House Fellowship and the Firm Foundation track: New Convert class, Believers' class, and Workers-in-training.\n\n[Detailed duties for this department will be communicated by the pastorate. Update this entry in src/lib/departments.json once finalised.]"
+		},
+		{
+			"id": "admin",
+			"name": "Administration / Workers & Members Directorate",
+			"tagline": "Records, directory, and admin support",
+			"rules": "• Maintain workers and members records and the church directory.\n• Support pastoral and church administration.\n\n[Detailed duties for this department will be communicated by the pastorate. Update this entry in src/lib/departments.json once finalised.]"
+		},
+		{
+			"id": "holy_police",
+			"name": "The Redeemed Volunteer (Holy Police)",
+			"tagline": "Direct parking and keep order",
+			"rules": "• Arrange and direct members' cars to park without causing an obstruction."
+		},
+		{
+			"id": "ushering",
+			"name": "Ushering",
+			"tagline": "Welcome, seat, and serve members",
+			"rules": "• Help ensure a smooth running of church service and minister to people in a variety of practical ways.\n• Meet and greet the congregation — represent the church to every new visitor while maintaining godly attributes.\n• Maintain order.\n• Sweep the church and clean the chairs before every service.\n• Take attendance.\n• Receive, count, and record offering.\n• Provide required information to the congregation and assistance as needed.\n• After the service, ensure the sanctuary is tidy by arranging all chairs and shutting all windows."
+		},
+		{
+			"id": "protocol",
+			"name": "Protocol",
+			"tagline": "Host visiting ministers and guests",
+			"rules": "• In charge of guest ministers invited to minister, with adequate follow-up."
+		},
+		{
+			"id": "sound",
+			"name": "Technical & Sound",
+			"tagline": "Run sound for every service",
+			"rules": "• In charge of the sound system of the church, including teens and children's church.\n• Make sure all church equipment outside is kept in a safe place after service before leaving.\n• Work hand in hand with the instrumentalists to ensure quality production of music."
+		},
+		{
+			"id": "media",
+			"name": "Media & Publicity",
+			"tagline": "Projection, social media, publicity",
+			"rules": "• After the service, ensure the sanctuary lights are off and all appliances switched off.\n• In charge of media and publicity of the church, including projecting any announcements.\n• Production of church flyers and evangelism materials.\n• Monitor the church's social media handles."
+		},
+		{
+			"id": "junior_church",
+			"name": "Junior Church (Children & Teens)",
+			"tagline": "Teach and shepherd the kids and teens",
+			"rules": "Covers both the Children Session and the Teen Session.\n\n• Demonstrate a positive and friendly attitude with the children/teens in your care.\n• Train children/teens in the way of the Lord through God's word with love and care.\n• Pray for the children/teens.\n• Develop a good relationship with them.\n• Build hope, faith, courage, confidence, and good morals in them.\n• Be interested in your students' academic performance."
+		},
+		{
+			"id": "accounts",
+			"name": "Account Department",
+			"tagline": "Manage church finances and records",
+			"rules": "• Help ensure a smooth running of church accounting systems and keep all records of payments and expenses.\n• Receive cash and cheques from ushers for proper lodgement to the bank.\n• Handle and disburse all money matters in the church."
+		},
+		{
+			"id": "maintenance",
+			"name": "Church Maintenance & Equipment Repairs",
+			"tagline": "Maintain and repair church facilities",
+			"rules": "• Maintain all church facilities and equipment.\n• After the service, ensure the sanctuary lights are off and all appliances switched off.\n• Carry out preventive maintenance on all facilities/equipment, perform needed repairs/service, and procure quotes for large repairs/remodels.\n• Make sure all church equipment outside is kept in a safe place after service before leaving.\n• Maintain a list of repairs needed.\n• Minor repairs to doors, windows, cabinets, floors, ceilings.\n• Touch-up paint and cosmetic repairs.\n• Inspect all church properties weekly.\n• Minor plumbing repairs.\n• Minor electrical repairs.\n• Minor installation projects.\n• Minor carpentry projects."
+		}
+	],
+	"current_department_extras": [{ "id": "none", "name": "None / new worker" }]
+}
